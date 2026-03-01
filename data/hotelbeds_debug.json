@@ -1,0 +1,601 @@
+{
+  "code": 372446,
+  "name": "Damac Maison Dubai Mall Street",
+  "categoryCode": "5EST",
+  "categoryName": "5 STARS",
+  "destinationCode": "DXB",
+  "destinationName": "Dubai",
+  "zoneCode": 1,
+  "zoneName": "Dubai",
+  "latitude": "25.19525200000000000000",
+  "longitude": "55.28377500000000000000",
+  "rooms": [
+    {
+      "code": "DBL.DX",
+      "name": "double deluxe",
+      "rates": [
+        {
+          "rateKey": "20260315|20260316|W|148|372446|DBL.DX|BAR SPE DEAL RO|RO||1~2~0||N@07~~2628c~-225267340~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000123f7e",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "126.63",
+          "allotment": 2,
+          "rateCommentsId": "148|51158|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "126.63",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|DBL.DX|BAR|RO||1~2~0||N@07~~256a5~-231782160~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000126194",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "148.97",
+          "allotment": 2,
+          "rateCommentsId": "148|15314|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "148.97",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|DBL.DX|BAR SPE DEAL BB|BB||1~2~0||N@07~~21baf~-1017351428~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000122a9d",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "157.42",
+          "allotment": 2,
+          "rateCommentsId": "148|51267|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "157.42",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|DBL.DX|BAR BB|BB||1~2~0||N@07~~214ce~-1476447281~N~~~NOR~~911D6AD59286466177108395060405AAUK00720000000001214b9",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "185.20",
+          "allotment": 2,
+          "rateCommentsId": "148|51269|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "185.20",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        }
+      ]
+    },
+    {
+      "code": "APT.B1-CV",
+      "name": "One Bedroom Suite City View",
+      "rates": [
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B1-CV|BAR SPE DEAL RO|RO||1~2~0||N@07~~260a4~-524728431~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000121094",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "148.16",
+          "allotment": 50,
+          "rateCommentsId": "148|51158|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "148.16",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B1-CV|BAR|RO||1~2~0||N@07~~207c2~-1841729934~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000121fae",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "174.31",
+          "allotment": 49,
+          "rateCommentsId": "148|15314|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "174.31",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B1-CV|BAR SPE DEAL BB|BB||1~2~0||N@07~~219c7~164512688~N~~~NOR~~911D6AD59286466177108395060405AAUK00720000000001260b2",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "178.96",
+          "allotment": 50,
+          "rateCommentsId": "148|51267|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "178.96",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B1-CV|BAR BB|BB||1~2~0||N@07~~229ea~-21044826~N~~~NOR~~911D6AD59286466177108395060405AAUK00720000000001236d2",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "210.54",
+          "allotment": 50,
+          "rateCommentsId": "148|51269|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "210.54",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        }
+      ]
+    },
+    {
+      "code": "APT.B2-CV",
+      "name": "Two Bedroom Suite City View",
+      "rates": [
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B2-CV|BAR|RO||1~2~0||N@07~~20b14f~1228812762~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000126312c",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "300.99",
+          "allotment": 27,
+          "rateCommentsId": "148|15314|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "300.99",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B2-CV|BAR SPE DEAL RO|RO||1~2~0||N@07~~24a16f~442599204~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000121d14a",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "330.29",
+          "allotment": 27,
+          "rateCommentsId": "148|51158|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "330.29",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B2-CV|BAR SPE DEAL BB|BB||1~2~0||N@07~~21f1b4~839140620~N~~~NOR~~911D6AD59286466177108395060405AAUK00720000000001258187",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "391.88",
+          "allotment": 27,
+          "rateCommentsId": "148|51267|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "391.88",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B2-CV|BAR BB|BB||1~2~0||N@07~~2441f2~762225543~N~~~NOR~~911D6AD59286466177108395060405AAUK007200000000012591bf",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "447.89",
+          "allotment": 27,
+          "rateCommentsId": "148|51269|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "447.89",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        }
+      ]
+    },
+    {
+      "code": "APT.B3-1",
+      "name": "3 Bedroom Suite",
+      "rates": [
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B3-1|BAR|RO||1~2~0||N@07~~22b1d1~365330734~N~~~NOR~~911D6AD59286466177108395060405AAUK007200000000012031a2",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "418.03",
+          "allotment": 10,
+          "rateCommentsId": "148|15314|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "418.03",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B3-1|BAR SPE DEAL RO|RO||1~2~0||N@07~~2331de~363940852~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000124f1ad",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "429.79",
+          "allotment": 10,
+          "rateCommentsId": "148|51158|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "RO",
+          "boardName": "ROOM ONLY",
+          "cancellationPolicies": [
+            {
+              "amount": "429.79",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B3-1|BAR SPE DEAL BB|BB||1~2~0||N@07~~225245~1107131672~N~~~NOR~~911D6AD59286466177108395060405AAUK0072000000000121020a",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "522.16",
+          "allotment": 10,
+          "rateCommentsId": "148|51267|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "522.16",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        },
+        {
+          "rateKey": "20260315|20260316|W|148|372446|APT.B3-1|BAR BB|BB||1~2~0||N@07~~22229d~1720341268~N~~~NOR~~911D6AD59286466177108395060405AAUK00720000000001212259",
+          "rateClass": "NOR",
+          "rateType": "BOOKABLE",
+          "net": "601.18",
+          "allotment": 10,
+          "rateCommentsId": "148|51269|0",
+          "paymentType": "AT_WEB",
+          "packaging": false,
+          "boardCode": "BB",
+          "boardName": "BED AND BREAKFAST",
+          "cancellationPolicies": [
+            {
+              "amount": "601.18",
+              "from": "2026-03-12T23:59:00+04:00"
+            }
+          ],
+          "taxes": {
+            "taxes": [
+              {
+                "included": false,
+                "amount": "20.00",
+                "currency": "AED",
+                "type": "TAX",
+                "clientAmount": "4.59",
+                "clientCurrency": "EUR",
+                "subType": "City Tax"
+              }
+            ],
+            "allIncluded": false
+          },
+          "rooms": 1,
+          "adults": 2,
+          "children": 0
+        }
+      ]
+    }
+  ],
+  "minRate": "126.63",
+  "maxRate": "601.18",
+  "currency": "EUR"
+}

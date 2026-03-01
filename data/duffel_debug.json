@@ -1,0 +1,233 @@
+{
+  "total_emissions_kg": "806",
+  "intended_total_amount": "132.85",
+  "intended_services": null,
+  "intended_base_amount": "112.58",
+  "available_airline_credit_ids": [],
+  "payment_requirements": {
+    "requires_instant_payment": false,
+    "price_guarantee_expires_at": "2026-02-16T15:45:49Z",
+    "payment_required_by": "2026-02-17T15:45:49Z"
+  },
+  "available_services": null,
+  "supported_passenger_identity_document_types": [
+    "passport",
+    "known_traveler_number",
+    "passenger_redress_number"
+  ],
+  "passenger_identity_documents_required": false,
+  "tax_currency": "USD",
+  "base_currency": "USD",
+  "base_amount": "112.58",
+  "supported_loyalty_programmes": [],
+  "private_fares": [],
+  "tax_amount": "20.27",
+  "total_currency": "USD",
+  "total_amount": "132.85",
+  "live_mode": false,
+  "created_at": "2026-02-14T15:45:49.487435Z",
+  "slices": [
+    {
+      "comparison_key": "B7zVVA==",
+      "ngs_shelf": 1,
+      "destination_type": "airport",
+      "origin_type": "airport",
+      "fare_brand_name": "Basic",
+      "segments": [
+        {
+          "origin_terminal": "2",
+          "destination_terminal": "1",
+          "aircraft": null,
+          "departing_at": "2026-03-15T10:50:00",
+          "arriving_at": "2026-03-15T12:29:00",
+          "operating_carrier": {
+            "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+            "logo_lockup_url": null,
+            "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+            "iata_code": "ZZ",
+            "name": "Duffel Airways",
+            "id": "arl_00009VME7D6ivUu8dn35WK"
+          },
+          "marketing_carrier": {
+            "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+            "logo_lockup_url": null,
+            "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+            "iata_code": "ZZ",
+            "name": "Duffel Airways",
+            "id": "arl_00009VME7D6ivUu8dn35WK"
+          },
+          "stops": [],
+          "operating_carrier_flight_number": "5482",
+          "marketing_carrier_flight_number": "5482",
+          "passengers": [
+            {
+              "baggages": [
+                {
+                  "quantity": 1,
+                  "type": "checked"
+                },
+                {
+                  "quantity": 1,
+                  "type": "carry_on"
+                }
+              ],
+              "cabin_class_marketing_name": "Economy",
+              "passenger_id": "pas_0000B3JgZ61k7yrT04EFgA",
+              "cabin": {
+                "amenities": {
+                  "wifi": {
+                    "cost": "paid",
+                    "available": true
+                  },
+                  "seat": {
+                    "pitch": "30",
+                    "legroom": "n/a",
+                    "type": null
+                  },
+                  "power": {
+                    "available": true
+                  }
+                },
+                "marketing_name": "Economy",
+                "name": "economy"
+              },
+              "fare_basis_code": "Y20LGTN2",
+              "cabin_class": "economy"
+            }
+          ],
+          "distance": "1926.048957562995",
+          "media": [],
+          "duration": "PT3H9M",
+          "destination": {
+            "iata_city_code": "DXB",
+            "iata_country_code": "AE",
+            "city_name": "Dubai",
+            "icao_code": "OMDB",
+            "iata_code": "DXB",
+            "latitude": 25.252987,
+            "longitude": 55.365035,
+            "city": {
+              "iata_city_code": "DXB",
+              "iata_country_code": "AE",
+              "city_name": null,
+              "icao_code": null,
+              "iata_code": "DXB",
+              "latitude": null,
+              "longitude": null,
+              "time_zone": null,
+              "type": "city",
+              "name": "Dubai",
+              "id": "cit_dxb_ae"
+            },
+            "time_zone": "Asia/Dubai",
+            "type": "airport",
+            "name": "Dubai International Airport",
+            "id": "arp_dxb_ae"
+          },
+          "origin": {
+            "iata_city_code": "BOM",
+            "iata_country_code": "IN",
+            "city_name": "Mumbai",
+            "icao_code": "VABB",
+            "iata_code": "BOM",
+            "latitude": 19.089283,
+            "longitude": 72.867536,
+            "city": null,
+            "time_zone": "Asia/Kolkata",
+            "type": "airport",
+            "name": "Chhatrapati Shivaji International Airport",
+            "id": "arp_bom_in"
+          },
+          "id": "seg_0000B3JgZ6JT452Vt2WPJ2"
+        }
+      ],
+      "conditions": {
+        "advance_seat_selection": null,
+        "priority_check_in": null,
+        "priority_boarding": null,
+        "change_before_departure": {
+          "penalty_currency": "GBP",
+          "penalty_amount": "20.00",
+          "allowed": true
+        }
+      },
+      "duration": "PT3H9M",
+      "destination": {
+        "iata_city_code": "DXB",
+        "iata_country_code": "AE",
+        "city_name": "Dubai",
+        "icao_code": "OMDB",
+        "iata_code": "DXB",
+        "latitude": 25.252987,
+        "longitude": 55.365035,
+        "city": {
+          "iata_city_code": "DXB",
+          "iata_country_code": "AE",
+          "city_name": null,
+          "icao_code": null,
+          "iata_code": "DXB",
+          "latitude": null,
+          "longitude": null,
+          "time_zone": null,
+          "type": "city",
+          "name": "Dubai",
+          "id": "cit_dxb_ae"
+        },
+        "time_zone": "Asia/Dubai",
+        "type": "airport",
+        "name": "Dubai International Airport",
+        "id": "arp_dxb_ae"
+      },
+      "origin": {
+        "iata_city_code": "BOM",
+        "iata_country_code": "IN",
+        "city_name": "Mumbai",
+        "icao_code": "VABB",
+        "iata_code": "BOM",
+        "latitude": 19.089283,
+        "longitude": 72.867536,
+        "city": null,
+        "time_zone": "Asia/Kolkata",
+        "type": "airport",
+        "name": "Chhatrapati Shivaji International Airport",
+        "id": "arp_bom_in"
+      },
+      "id": "sli_0000B3JgZ6JT452Vt2WPJ3"
+    }
+  ],
+  "passengers": [
+    {
+      "fare_type": null,
+      "loyalty_programme_accounts": [],
+      "family_name": null,
+      "given_name": null,
+      "age": null,
+      "type": "adult",
+      "id": "pas_0000B3JgZ61k7yrT04EFgA"
+    }
+  ],
+  "conditions": {
+    "refund_before_departure": {
+      "penalty_currency": "GBP",
+      "penalty_amount": "20.00",
+      "allowed": true
+    },
+    "change_before_departure": {
+      "penalty_currency": "GBP",
+      "penalty_amount": "20.00",
+      "allowed": true
+    }
+  },
+  "updated_at": "2026-02-14T15:45:49.487435Z",
+  "expires_at": "2026-02-14T16:15:49.487439Z",
+  "partial": false,
+  "owner": {
+    "logo_symbol_url": "https://assets.duffel.com/img/airlines/for-light-background/full-color-logo/ZZ.svg",
+    "logo_lockup_url": null,
+    "conditions_of_carriage_url": "https://duffelairways.com/dummy-url/conditions-of-carriage",
+    "iata_code": "ZZ",
+    "name": "Duffel Airways",
+    "id": "arl_00009VME7D6ivUu8dn35WK"
+  },
+  "id": "off_0000B3JgZ6JT452Vt2WPJ4"
+}
