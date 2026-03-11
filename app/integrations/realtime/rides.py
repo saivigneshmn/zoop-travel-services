@@ -139,29 +139,17 @@ async def book_transfer(
     client_ref: str = "ZOOP_AI_V1"
 ) -> Dict[str, Any]:
     """
-    Book a selected transfer.
-    Falls back to mock booking if API fails or credentials missing.
+    Book a selected transfer using Hotelbeds API.
     """
-    
-    # 1. Mock Fallback (Default for demo/forbidden credentials)
-    params = {
-        "status": "CONFIRMED",
-        "reference": f"MOCK-{int(time.time())}",
-        "holder": holder,
-        "price": 45.00 # Simulated
-    }
-
-    # 2. Check Credentials
     if not settings.HOTELBEDS_API_KEY or not settings.HOTELBEDS_SECRET:
-        logger.warning("Hotelbeds credentials missing. Using mock booking.")
-        return params
+        logger.error("Hotelbeds credentials missing. Cannot book transfer.")
+        return {"status": "FAILED", "error": "Credentials missing"}
 
     if not rate_key:
         logger.error("No rateKey provided for booking.")
-        return params
+        return {"status": "FAILED", "error": "Missing rateKey"}
 
-    # 3. Real API Call
-    url = "https://api.test.hotelbeds.com/transfer-api/1.0/bookings"
+    url = f"{settings.HOTELBEDS_BASE_URL.replace('hotel-api', 'transfer-api')}/1.0/bookings"
     signature = generate_signature(settings.HOTELBEDS_API_KEY, settings.HOTELBEDS_SECRET)
     headers = {
         "Api-key": settings.HOTELBEDS_API_KEY,
@@ -176,8 +164,8 @@ async def book_transfer(
             {
                 "type": "FLIGHT",
                 "direction": "ARRIVAL",
-                "code": "XR1234", # Mock flight
-                "companyName": "AirCompany"
+                "code": "XR1234",
+                "companyName": "Unknown"
             }
         ]
 
@@ -188,11 +176,10 @@ async def book_transfer(
             {
                 "rateKey": rate_key,
                 "transferDetails": transfer_details,
-                # For GPS transfers, API often requires pickup/dropoff overrides logic.
             }
         ],
         "clientReference": client_ref,
-        "remark": "Booked via Zoop AI"
+        "remark": "Booked via Zoop"
     }
 
     try:
@@ -213,9 +200,8 @@ async def book_transfer(
                     }
             
             logger.error(f"Booking API Failed: {response.status_code} - {response.text}")
-            # Fallback to mock on error to keep demo alive
-            return params
+            return {"status": "FAILED", "error": f"API Error {response.status_code}"}
 
     except Exception as e:
         logger.error(f"Booking exception: {e}")
-        return params
+        return {"status": "FAILED", "error": str(e)}

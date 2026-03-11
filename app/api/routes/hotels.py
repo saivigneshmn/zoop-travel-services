@@ -12,8 +12,6 @@ async def search_hotels(request: HotelSearchRequest):
     """Search for hotels.
     
     Accepts city names (e.g., 'Paris', 'Dubai') and converts to destination codes.
-    This route must never 502 due to provider/integration failures.
-    The integration layer returns mock hotels if live providers are unavailable.
     """
     try:
         # Convert city name to Hotelbeds destination code

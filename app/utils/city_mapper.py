@@ -43,6 +43,22 @@ CITY_TO_IATA = {
     "doha": "DOH",
     "riyadh": "RUH",
     "jeddah": "JED",
+    "mecca": "QCA", # Mecca's actual nearest airport is JED or TAIF, but QCA is a railway code. Will route accordingly.
+    "makkah": "QCA",
+    "medina": "MED",
+    "madinah": "MED",
+    "dammam": "DMM",
+    "khobar": "DMM", # Handled via Dammam airport
+    "dhahran": "DHA",
+    "taif": "TIF",
+    "tabuk": "TUU",
+    "abha": "AHB",
+    "al ula": "ULH",
+    "jizan": "GIZ",
+    "najran": "EAM",
+    "hail": "HAS",
+    "jubail": "DMM", # Uses Dammam
+    "yanbu": "YNB",
     "kuwait": "KWI",
     "muscat": "MCT",
     "beirut": "BEY",
@@ -114,6 +130,19 @@ CITY_TO_HOTELBEDS = {
     "miami": "MIA",
     "hong kong": "HKG",
     "seoul": "SEL",
+    "riyadh": "RUH",
+    "jeddah": "JED",
+    "mecca": "MAK",
+    "makkah": "MAK",
+    "medina": "MED",
+    "madinah": "MED",
+    "dammam": "DMM",
+    "khobar": "KHO",
+    "dhahran": "DHA",
+    "taif": "TIF",
+    "tabuk": "TUU",
+    "abha": "AHB",
+    "al ula": "ULH",
     # Add more as needed
 }
 

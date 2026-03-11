@@ -1,13 +1,15 @@
 # Zoop Travel Services
 
-Real-time travel booking API integrating flights, hotels, and rides with live data from Duffel, Hotelbeds, and Amadeus.
+Real-time travel booking API integrating flights, hotels, rides, and activities with live data from Duffel, Hotelbeds, and Amadeus.
 
 ## Features
 
 - **Real-Time Flights** - Live pricing, baggage, amenities via Duffel & Amadeus
-- **Real-Time Hotels** - Live availability, coordinates, images via Hotelbeds
-- **Real-Time Rides** - Point-to-point transfers via Amadeus
+- **Real-Time Hotels** - Live availability, coordinates, images via Hotelbeds & Amadeus
+- **Real-Time Rides** - Point-to-point transfers via Amadeus with GPS geocoding
+- **Real-Time Activities** - Tours and experiences via Amadeus
 - **Smart City Mapping** - Users enter city names, system converts to codes automatically
+- **GPS Geocoding** - Automatic coordinate conversion for rides and activities
 - **WebSocket Support** - Real-time streaming for conversational booking
 
 ## Quick Start
@@ -55,6 +57,16 @@ POST /rides/search
 }
 ```
 
+### Search Activities
+```bash
+POST /activities/search
+{
+  "destination": "Riyadh",
+  "start_date": "2026-05-15",
+  "end_date": "2026-05-20"
+}
+```
+
 ## Configuration
 
 Create `.env` file:
@@ -83,7 +95,16 @@ python scripts/test_all_apis.py
 - FastAPI
 - Python 3.11+
 - Duffel, Hotelbeds, Amadeus APIs
+- OpenStreetMap Nominatim (Geocoding)
 - WebSocket support
+
+## Saudi Arabia Ready
+
+Fully optimized for Saudi Arabian markets:
+- ✅ Flights: RUH, JED, MED, DMM, AHB airports mapped
+- ✅ Hotels: All major Saudi cities supported
+- ✅ Rides: GPS geocoding works nationwide
+- ✅ Activities: Amadeus integration for all regions
 
 ## License
 

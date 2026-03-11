@@ -15,7 +15,6 @@ def get_coordinates(location_str: str) -> Optional[Tuple[float, float]]:
         return None
         
     try:
-        # Senior Dev Note: Always use a descriptive user_agent for OSM policies
         geolocator = Nominatim(user_agent="zoop_ai_travel_assistant_production_v1")
         location = geolocator.geocode(location_str, timeout=10)
         if location:

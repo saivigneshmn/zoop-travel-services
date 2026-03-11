@@ -16,7 +16,6 @@ class AIService:
     - OpenAI is the PRIMARY model
     - OpenRouter is the fallback
     - Guarantees a single clean response
-    - Automatically fills missing flight, hotel, or activity data with realistic mock values
     """
 
     def __init__(self):
@@ -29,7 +28,7 @@ class AIService:
         """
         Main AI response method.
         Tries OpenAI first, then OpenRouter as fallback.
-        Ensures context is always populated, mocking missing data if necessary.
+        Ensures context is always populated.
         """
         # Ensure context is non-empty and always a dict
         context = self._ensure_context(context)
@@ -177,38 +176,25 @@ class AIService:
                     import json
                     return json.loads(content)
             else:
-                # Fallback / Mock for testing without keys
-                import json
-                if type == "flight":
-                    return {"origin": "BOM", "destination": "DXB", "date": "2026-02-15"}
-                else:
-                    return {"destination": "Dubai", "check_in": "2026-02-15", "check_out": "2026-02-18", "guests": 2, "rooms": 1}
+                logger.error("No OpenAI Key configuring, returning empty dict for params")
+                return {}
 
         except Exception as e:
             logger.error(f"Extraction failed: {e}")
-            if type == "flight":
-                return {"origin": "BOM", "destination": "DXB", "date": "2026-02-15"}
-            return {"destination": "Dubai", "check_in": "2026-02-15", "check_out": "2026-02-18", "guests": 2, "rooms": 1}
+            return {}
 
     def _ensure_context(self, context: Optional[Any]) -> dict:
         """
         Ensure that context is always a dict with flights, hotels, activities.
-        Accepts lists or dicts and fills missing data with mocks.
+        Accepts lists or dicts.
         """
-        # If context is None or list, wrap in dict
         if context is None:
             context_dict = {}
         elif isinstance(context, list):
-            # Assume it's a list of activities if keys not present
             context_dict = {"activities": context}
         elif isinstance(context, dict):
             context_dict = context.copy()
         else:
-            # Unknown type → ignore
             context_dict = {}
-
-        # Ensure each key has at least one realistic item
-        # REMOVED MOCK INJECTION for Real-Time Plan
-        # We rely on real data or empty lists now.
         
         return context_dict

@@ -100,6 +100,24 @@ async def get_amadeus_transfers(
             "endCityName": "Dubai", 
             "endCountryCode": "AE"
         })
+    elif start_lat >= 24.0 and start_lat <= 25.0 and start_lng >= 46.0 and start_lng <= 47.0: # Riyadh approx
+        body.update({
+            "startLocationCode": "RUH", 
+            "startCityName": "Riyadh", 
+            "startCountryCode": "SA",
+            "endAddressLine": "Kingdom Centre",
+            "endCityName": "Riyadh", 
+            "endCountryCode": "SA"
+        })
+    elif start_lat >= 21.0 and start_lat <= 22.0 and start_lng >= 39.0 and start_lng <= 40.0: # Jeddah approx
+        body.update({
+            "startLocationCode": "JED", 
+            "startCityName": "Jeddah", 
+            "startCountryCode": "SA",
+            "endAddressLine": "King Fahd's Fountain",
+            "endCityName": "Jeddah", 
+            "endCountryCode": "SA"
+        })
 
     amadeus = get_amadeus_client()
     if not amadeus:
@@ -275,4 +293,47 @@ async def search_amadeus_hotels(city_code: str, check_in: str, check_out: str) -
         return []
     except ResponseError as error:
         logger.error(f"Amadeus Hotel Search Error: {error}")
+        return []
+
+async def search_amadeus_activities(lat: float, lng: float, radius: int = 50) -> List[Dict[str, Any]]:
+    """
+    Search for activities and tours using Amadeus based on coordinates.
+    """
+    amadeus = get_amadeus_client()
+    if not amadeus:
+        return []
+
+    try:
+        response = await asyncio.to_thread(
+            amadeus.shopping.activities.get,
+            latitude=lat,
+            longitude=lng,
+            radius=radius
+        )
+        
+        if response.data:
+            results = []
+            for activity in response.data:
+                price = activity.get("price", {})
+                amount = float(price.get("amount", 0))
+                currency = price.get("currencyCode", "USD")
+                
+                pictures = activity.get("pictures", [])
+                image = pictures[0] if pictures else "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=500&h=500&fit=crop"
+                
+                results.append({
+                    "id": activity.get("id"),
+                    "name": activity.get("name"),
+                    "price": amount,
+                    "currency": currency,
+                    "rating": activity.get("rating", "4.0"),
+                    "image": image,
+                    "description": activity.get("shortDescription", "Amazing activity"),
+                    "bookingURL": activity.get("bookingLink"),
+                    "provider": "Amadeus"
+                })
+            return results
+        return []
+    except ResponseError as error:
+        logger.error(f"Amadeus Activities Search Error: {error}")
         return []

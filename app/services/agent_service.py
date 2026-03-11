@@ -24,7 +24,6 @@ class TravelService:
     """
     Handles real-time travel booking conversations over WebSocket.
     Supports flights, hotels, and activities while preserving previous session state.
-    Automatically injects default/mock data so BOOKING JSON is never empty.
     """
 
     def __init__(self) -> None:
@@ -162,11 +161,19 @@ class TravelService:
                     start_match = re.search(r"from (\d{4}-\d{2}-\d{2})", text)
                     end_match = re.search(r"to (\d{4}-\d{2}-\d{2})", text)
 
-                    destination_id = "684"
+                    if dest_match:
+                        destination_name = dest_match.group(1).strip()
+                    elif session.hotel and len(session.hotel) > 0:
+                        destination_name = session.hotel[0].get("location", "Riyadh")
+                    elif session.flight and len(session.flight) > 0:
+                        destination_name = session.flight[0].get("destination", "Riyadh")
+                    else:
+                        destination_name = "Riyadh"
+
                     start_date = start_match.group(1) if start_match else "2026-01-06"
                     end_date = end_match.group(1) if end_match else "2026-01-10"
 
-                    activities = await get_activities(destination_id, start_date, end_date)
+                    activities = await get_activities(destination_name, start_date, end_date)
                     session.activities = activities or session.activities
                     session.step = "activity"
                     response = await self.ai.respond(
